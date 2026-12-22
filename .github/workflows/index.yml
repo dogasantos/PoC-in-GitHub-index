@@ -4,60 +4,55 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '0 0 * * *'
+  push:
+    branches: [main]
+    paths:
+      - generate_index.py
+      - .github/workflows/index.yml
+
+concurrency:
+  group: generate-index
+
+permissions:
+  contents: write
 
 jobs:
   generate-index:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-      pull-requests: write
-
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
-      - name: Checkout Index Repository
-        # Checks out your repository (PoC-in-GitHub-index) into the default path
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          # A queued run must start from the latest index commit.
+          ref: main
 
-      - name: Clone PoC-in-GitHub Repository
-        # Clones the target repository into a subdirectory
-        uses: actions/checkout@v4
+      - uses: actions/setup-python@v7
         with:
-          repository: nomi-sec/PoC-in-GitHub
-          path: 'PoC-in-GitHub'
-          fetch-depth: 1
-          token: ${{ secrets.GITHUB_TOKEN }}
+          python-version: '3.13'
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.x'
+      - name: Test
+        run: python -m unittest discover tests
 
-      - name: Generate Index
-        # The script is in the root and creates poc_index.json in the root
-        run: python generate_index.py
+      - name: Generate index
+        run: python generate_index.py --notes "$RUNNER_TEMP/notes.md"
 
-      - name: Commit and Push changes
-        uses: stefanzweifel/git-auto-commit-action@v5
-        id: commit
-        with:
-          commit_message: "🤖 Update PoC index [skip ci]"
-          file_pattern: "poc_index.json"
-          commit_user_name: GitHub Actions Bot
-          commit_user_email: actions@github.com
-          commit_author: GitHub Actions Bot <actions@github.com>
-          # The working directory is the root, where the file was created
-          # This is the crucial line that was missing or incorrect before
-          # The default working directory is the root of the checked out repository
-          # We just need to ensure the file is created there.
+      - name: Commit and release
+        run: |
+          git add --all
+          if git diff --cached --quiet; then
+            echo "No upstream changes." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
 
-      - name: Create Release and Upload Asset
-        if: steps.commit.outputs.changes_detected == 'true'
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: index-v${{ github.run_number }}
-          name: PoC Index Update ${{ github.run_number }}
-          body: |
-            Automated update of the PoC-in-GitHub index.
-            This release contains the latest `poc_index.json` file.
-          files: poc_index.json
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit --quiet -m "Update PoC index"
+          git push
+
+          gh release create "index-v$GITHUB_RUN_NUMBER" poc_index.json \
+            --target "$(git rev-parse HEAD)" \
+            --title "PoC Index Update $GITHUB_RUN_NUMBER" \
+            --notes-file "$RUNNER_TEMP/notes.md"
+          cat "$RUNNER_TEMP/notes.md" >> "$GITHUB_STEP_SUMMARY"
