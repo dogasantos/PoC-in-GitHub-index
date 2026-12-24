@@ -32,7 +32,7 @@
 <text x="279.1" y="314" text-anchor="middle" fill="#9da7b3">’06</text>
 <path fill="#338ced" d="M296.1 296V296.0q0 -0.7 0.7 -0.7h20.6q0.7 0 0.7 0.7V296z"/>
 <text x="307.2" y="314" text-anchor="middle" fill="#9da7b3">’07</text>
-<path fill="#338ced" d="M324.3 296V296.0q0 -1.1 1.1 -1.1h20.0q1.1 0 1.1 1.1V296z"/>
+<path fill="#338ced" d="M324.3 296V296.0q0 -1.1 1.1 -1.1h19.9q1.1 0 1.1 1.1V296z"/>
 <text x="335.4" y="314" text-anchor="middle" fill="#9da7b3">’08</text>
 <path fill="#338ced" d="M352.4 296V296.0q0 -1.2 1.2 -1.2h19.7q1.2 0 1.2 1.2V296z"/>
 <text x="363.5" y="314" text-anchor="middle" fill="#9da7b3">’09</text>
@@ -66,9 +66,9 @@
 <text x="757.5" y="314" text-anchor="middle" fill="#9da7b3">’23</text>
 <path fill="#338ced" d="M774.6 296V235.2q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
 <text x="785.6" y="314" text-anchor="middle" fill="#9da7b3">’24</text>
-<path fill="#338ced" d="M802.7 296V226.1q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
+<path fill="#338ced" d="M802.7 296V226.0q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
 <text x="813.8" y="314" text-anchor="middle" fill="#9da7b3">’25</text>
-<path fill="#338ced" d="M830.9 296V108.7q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
+<path fill="#338ced" d="M830.9 296V107.7q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
 <text x="841.9" y="314" text-anchor="middle" fill="#9da7b3">’26</text>
-<text x="841.9" y="98.7" text-anchor="middle" font-weight="600" fill="#f0f6fc">4,347</text>
+<text x="841.9" y="97.7" text-anchor="middle" font-weight="600" fill="#f0f6fc">4,371</text>
 </svg>
