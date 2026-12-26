@@ -48,7 +48,7 @@
 <text x="504.2" y="314" text-anchor="middle" fill="#9da7b3">’14</text>
 <path fill="#338ced" d="M521.3 296V294.1q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
 <text x="532.4" y="314" text-anchor="middle" fill="#9da7b3">’15</text>
-<path fill="#338ced" d="M549.4 296V292.3q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
+<path fill="#338ced" d="M549.4 296V292.4q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
 <text x="560.5" y="314" text-anchor="middle" fill="#9da7b3">’16</text>
 <path fill="#338ced" d="M577.6 296V287.1q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
 <text x="588.6" y="314" text-anchor="middle" fill="#9da7b3">’17</text>
@@ -60,15 +60,15 @@
 <text x="673.1" y="314" text-anchor="middle" fill="#9da7b3">’20</text>
 <path fill="#338ced" d="M690.1 296V263.3q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
 <text x="701.2" y="314" text-anchor="middle" fill="#9da7b3">’21</text>
-<path fill="#338ced" d="M718.3 296V259.6q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
+<path fill="#338ced" d="M718.3 296V259.7q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
 <text x="729.4" y="314" text-anchor="middle" fill="#9da7b3">’22</text>
-<path fill="#338ced" d="M746.4 296V247.1q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
+<path fill="#338ced" d="M746.4 296V247.2q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
 <text x="757.5" y="314" text-anchor="middle" fill="#9da7b3">’23</text>
 <path fill="#338ced" d="M774.6 296V235.2q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
 <text x="785.6" y="314" text-anchor="middle" fill="#9da7b3">’24</text>
 <path fill="#338ced" d="M802.7 296V225.9q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
 <text x="813.8" y="314" text-anchor="middle" fill="#9da7b3">’25</text>
-<path fill="#338ced" d="M830.9 296V106.9q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
+<path fill="#338ced" d="M830.9 296V106.4q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
 <text x="841.9" y="314" text-anchor="middle" fill="#9da7b3">’26</text>
-<text x="841.9" y="96.9" text-anchor="middle" font-weight="600" fill="#f0f6fc">4,388</text>
+<text x="841.9" y="96.4" text-anchor="middle" font-weight="600" fill="#f0f6fc">4,399</text>
 </svg>
