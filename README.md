@@ -15,7 +15,7 @@
 <!-- summary:start -->
 | CVEs indexed | CVEs from 2026 | CVE years |
 |:---:|:---:|:---:|
-| **13,236** | **4,399** | **1999–2026** |
+| **13,259** | **4,418** | **1999–2026** |
 <!-- summary:end -->
 
 <img alt="Column chart of CVEs with a public PoC on GitHub, by CVE year. The counts are in the table under CVEs by year." src="assets/cves-by-year.svg" width="100%">
@@ -88,11 +88,11 @@ The file is available from two places:
 <!-- years:start -->
 | CVE year | CVEs |
 |---|---:|
-| 2026 | 4,399 |
+| 2026 | 4,418 |
 | 2025 | 1,684 |
 | 2024 | 1,472 |
-| 2023 | 1,201 |
-| 2022 | 916 |
+| 2023 | 1,202 |
+| 2022 | 919 |
 | 2021 | 834 |
 | 2020 | 719 |
 | 2019 | 543 |
