@@ -56,7 +56,7 @@
 <text x="616.8" y="314" text-anchor="middle" fill="#9da7b3">’18</text>
 <path fill="#338ced" d="M633.9 296V276.1q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
 <text x="644.9" y="314" text-anchor="middle" fill="#9da7b3">’19</text>
-<path fill="#338ced" d="M662.0 296V268.4q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
+<path fill="#338ced" d="M662.0 296V268.5q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
 <text x="673.1" y="314" text-anchor="middle" fill="#9da7b3">’20</text>
 <path fill="#338ced" d="M690.1 296V263.3q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
 <text x="701.2" y="314" text-anchor="middle" fill="#9da7b3">’21</text>
@@ -64,11 +64,11 @@
 <text x="729.4" y="314" text-anchor="middle" fill="#9da7b3">’22</text>
 <path fill="#338ced" d="M746.4 296V247.1q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
 <text x="757.5" y="314" text-anchor="middle" fill="#9da7b3">’23</text>
-<path fill="#338ced" d="M774.6 296V235.3q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
+<path fill="#338ced" d="M774.6 296V235.4q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
 <text x="785.6" y="314" text-anchor="middle" fill="#9da7b3">’24</text>
 <path fill="#338ced" d="M802.7 296V225.9q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
 <text x="813.8" y="314" text-anchor="middle" fill="#9da7b3">’25</text>
-<path fill="#338ced" d="M830.9 296V101.9q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
+<path fill="#338ced" d="M830.9 296V100.9q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
 <text x="841.9" y="314" text-anchor="middle" fill="#9da7b3">’26</text>
-<text x="841.9" y="91.9" text-anchor="middle" font-weight="600" fill="#f0f6fc">4,503</text>
+<text x="841.9" y="90.9" text-anchor="middle" font-weight="600" fill="#f0f6fc">4,524</text>
 </svg>
