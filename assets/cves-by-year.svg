@@ -14,61 +14,64 @@
 <text x="60" y="124.0" text-anchor="end" fill="#9da7b3">4,000</text>
 <path d="M68 76.0H856" stroke="#262c36"/>
 <text x="60" y="80.0" text-anchor="end" fill="#9da7b3">5,000</text>
-<path fill="#338ced" d="M71.0 296V296.0q0 -0.3 0.3 -0.3h21.6q0.3 0 0.3 0.3V296z"/>
-<text x="82.1" y="314" text-anchor="middle" fill="#9da7b3">’99</text>
-<path fill="#338ced" d="M99.1 296V296.0q0 -0.2 0.2 -0.2h21.7q0.2 0 0.2 0.2V296z"/>
-<text x="110.2" y="314" text-anchor="middle" fill="#9da7b3">’00</text>
-<path fill="#338ced" d="M127.3 296V296.0q0 -0.4 0.4 -0.4h21.4q0.4 0 0.4 0.4V296z"/>
-<text x="138.4" y="314" text-anchor="middle" fill="#9da7b3">’01</text>
-<path fill="#338ced" d="M155.4 296V296.0q0 -0.7 0.7 -0.7h20.6q0.7 0 0.7 0.7V296z"/>
-<text x="166.5" y="314" text-anchor="middle" fill="#9da7b3">’02</text>
-<path fill="#338ced" d="M183.6 296V296.0q0 -0.3 0.3 -0.3h21.5q0.3 0 0.3 0.3V296z"/>
-<text x="194.6" y="314" text-anchor="middle" fill="#9da7b3">’03</text>
-<path fill="#338ced" d="M211.7 296V296.0q0 -0.5 0.5 -0.5h21.2q0.5 0 0.5 0.5V296z"/>
-<text x="222.8" y="314" text-anchor="middle" fill="#9da7b3">’04</text>
-<path fill="#338ced" d="M239.9 296V296.0q0 -0.4 0.4 -0.4h21.4q0.4 0 0.4 0.4V296z"/>
-<text x="250.9" y="314" text-anchor="middle" fill="#9da7b3">’05</text>
-<path fill="#338ced" d="M268.0 296V296.0q0 -0.6 0.6 -0.6h20.9q0.6 0 0.6 0.6V296z"/>
-<text x="279.1" y="314" text-anchor="middle" fill="#9da7b3">’06</text>
-<path fill="#338ced" d="M296.1 296V296.0q0 -0.7 0.7 -0.7h20.6q0.7 0 0.7 0.7V296z"/>
-<text x="307.2" y="314" text-anchor="middle" fill="#9da7b3">’07</text>
-<path fill="#338ced" d="M324.3 296V296.0q0 -1.1 1.1 -1.1h19.9q1.1 0 1.1 1.1V296z"/>
-<text x="335.4" y="314" text-anchor="middle" fill="#9da7b3">’08</text>
-<path fill="#338ced" d="M352.4 296V296.0q0 -1.2 1.2 -1.2h19.7q1.2 0 1.2 1.2V296z"/>
-<text x="363.5" y="314" text-anchor="middle" fill="#9da7b3">’09</text>
-<path fill="#338ced" d="M380.6 296V296.0q0 -1.5 1.5 -1.5h19.1q1.5 0 1.5 1.5V296z"/>
-<text x="391.6" y="314" text-anchor="middle" fill="#9da7b3">’10</text>
-<path fill="#338ced" d="M408.7 296V296.0q0 -1.1 1.1 -1.1h19.9q1.1 0 1.1 1.1V296z"/>
-<text x="419.8" y="314" text-anchor="middle" fill="#9da7b3">’11</text>
-<path fill="#338ced" d="M436.9 296V296.0q0 -1.9 1.9 -1.9h18.4q1.9 0 1.9 1.9V296z"/>
-<text x="447.9" y="314" text-anchor="middle" fill="#9da7b3">’12</text>
-<path fill="#338ced" d="M465.0 296V296.0q0 -2.8 2.8 -2.8h16.5q2.8 0 2.8 2.8V296z"/>
-<text x="476.1" y="314" text-anchor="middle" fill="#9da7b3">’13</text>
-<path fill="#338ced" d="M493.1 296V295.1q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
-<text x="504.2" y="314" text-anchor="middle" fill="#9da7b3">’14</text>
-<path fill="#338ced" d="M521.3 296V294.1q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
-<text x="532.4" y="314" text-anchor="middle" fill="#9da7b3">’15</text>
-<path fill="#338ced" d="M549.4 296V292.4q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
-<text x="560.5" y="314" text-anchor="middle" fill="#9da7b3">’16</text>
-<path fill="#338ced" d="M577.6 296V287.1q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
-<text x="588.6" y="314" text-anchor="middle" fill="#9da7b3">’17</text>
-<path fill="#338ced" d="M605.7 296V280.5q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
-<text x="616.8" y="314" text-anchor="middle" fill="#9da7b3">’18</text>
-<path fill="#338ced" d="M633.9 296V276.1q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
-<text x="644.9" y="314" text-anchor="middle" fill="#9da7b3">’19</text>
-<path fill="#338ced" d="M662.0 296V268.5q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
-<text x="673.1" y="314" text-anchor="middle" fill="#9da7b3">’20</text>
-<path fill="#338ced" d="M690.1 296V263.3q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
-<text x="701.2" y="314" text-anchor="middle" fill="#9da7b3">’21</text>
-<path fill="#338ced" d="M718.3 296V259.6q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
-<text x="729.4" y="314" text-anchor="middle" fill="#9da7b3">’22</text>
-<path fill="#338ced" d="M746.4 296V247.1q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
-<text x="757.5" y="314" text-anchor="middle" fill="#9da7b3">’23</text>
-<path fill="#338ced" d="M774.6 296V235.4q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
-<text x="785.6" y="314" text-anchor="middle" fill="#9da7b3">’24</text>
-<path fill="#338ced" d="M802.7 296V225.9q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
-<text x="813.8" y="314" text-anchor="middle" fill="#9da7b3">’25</text>
-<path fill="#338ced" d="M830.9 296V100.1q0 -4.0 4.0 -4.0h14.1q4.0 0 4.0 4.0V296z"/>
-<text x="841.9" y="314" text-anchor="middle" fill="#9da7b3">’26</text>
-<text x="841.9" y="90.1" text-anchor="middle" font-weight="600" fill="#f0f6fc">4,543</text>
+<path fill="#338ced" d="M71.0 296V296.0q0 -0.3 0.3 -0.3h20.6q0.3 0 0.3 0.3V296z"/>
+<text x="81.6" y="314" text-anchor="middle" fill="#9da7b3">’99</text>
+<path fill="#338ced" d="M98.2 296V296.0q0 -0.2 0.2 -0.2h20.7q0.2 0 0.2 0.2V296z"/>
+<text x="108.8" y="314" text-anchor="middle" fill="#9da7b3">’00</text>
+<path fill="#338ced" d="M125.3 296V296.0q0 -0.4 0.4 -0.4h20.4q0.4 0 0.4 0.4V296z"/>
+<text x="135.9" y="314" text-anchor="middle" fill="#9da7b3">’01</text>
+<path fill="#338ced" d="M152.5 296V296.0q0 -0.7 0.7 -0.7h19.7q0.7 0 0.7 0.7V296z"/>
+<text x="163.1" y="314" text-anchor="middle" fill="#9da7b3">’02</text>
+<path fill="#338ced" d="M179.7 296V296.0q0 -0.3 0.3 -0.3h20.6q0.3 0 0.3 0.3V296z"/>
+<text x="190.3" y="314" text-anchor="middle" fill="#9da7b3">’03</text>
+<path fill="#338ced" d="M206.9 296V296.0q0 -0.5 0.5 -0.5h20.2q0.5 0 0.5 0.5V296z"/>
+<text x="217.4" y="314" text-anchor="middle" fill="#9da7b3">’04</text>
+<path fill="#338ced" d="M234.0 296V296.0q0 -0.4 0.4 -0.4h20.5q0.4 0 0.4 0.4V296z"/>
+<text x="244.6" y="314" text-anchor="middle" fill="#9da7b3">’05</text>
+<path fill="#338ced" d="M261.2 296V296.0q0 -0.6 0.6 -0.6h19.9q0.6 0 0.6 0.6V296z"/>
+<text x="271.8" y="314" text-anchor="middle" fill="#9da7b3">’06</text>
+<path fill="#338ced" d="M288.4 296V296.0q0 -0.7 0.7 -0.7h19.7q0.7 0 0.7 0.7V296z"/>
+<text x="299.0" y="314" text-anchor="middle" fill="#9da7b3">’07</text>
+<path fill="#338ced" d="M315.6 296V296.0q0 -1.1 1.1 -1.1h19.0q1.1 0 1.1 1.1V296z"/>
+<text x="326.1" y="314" text-anchor="middle" fill="#9da7b3">’08</text>
+<path fill="#338ced" d="M342.7 296V296.0q0 -1.2 1.2 -1.2h18.7q1.2 0 1.2 1.2V296z"/>
+<text x="353.3" y="314" text-anchor="middle" fill="#9da7b3">’09</text>
+<path fill="#338ced" d="M369.9 296V296.0q0 -1.5 1.5 -1.5h18.1q1.5 0 1.5 1.5V296z"/>
+<text x="380.5" y="314" text-anchor="middle" fill="#9da7b3">’10</text>
+<path fill="#338ced" d="M397.1 296V296.0q0 -1.1 1.1 -1.1h19.0q1.1 0 1.1 1.1V296z"/>
+<text x="407.7" y="314" text-anchor="middle" fill="#9da7b3">’11</text>
+<path fill="#338ced" d="M424.2 296V296.0q0 -1.9 1.9 -1.9h17.4q1.9 0 1.9 1.9V296z"/>
+<text x="434.8" y="314" text-anchor="middle" fill="#9da7b3">’12</text>
+<path fill="#338ced" d="M451.4 296V296.0q0 -2.8 2.8 -2.8h15.5q2.8 0 2.8 2.8V296z"/>
+<text x="462.0" y="314" text-anchor="middle" fill="#9da7b3">’13</text>
+<path fill="#338ced" d="M478.6 296V295.1q0 -4.0 4.0 -4.0h13.2q4.0 0 4.0 4.0V296z"/>
+<text x="489.2" y="314" text-anchor="middle" fill="#9da7b3">’14</text>
+<path fill="#338ced" d="M505.8 296V294.1q0 -4.0 4.0 -4.0h13.2q4.0 0 4.0 4.0V296z"/>
+<text x="516.3" y="314" text-anchor="middle" fill="#9da7b3">’15</text>
+<path fill="#338ced" d="M532.9 296V292.4q0 -4.0 4.0 -4.0h13.2q4.0 0 4.0 4.0V296z"/>
+<text x="543.5" y="314" text-anchor="middle" fill="#9da7b3">’16</text>
+<path fill="#338ced" d="M560.1 296V287.1q0 -4.0 4.0 -4.0h13.2q4.0 0 4.0 4.0V296z"/>
+<text x="570.7" y="314" text-anchor="middle" fill="#9da7b3">’17</text>
+<path fill="#338ced" d="M587.3 296V280.5q0 -4.0 4.0 -4.0h13.2q4.0 0 4.0 4.0V296z"/>
+<text x="597.9" y="314" text-anchor="middle" fill="#9da7b3">’18</text>
+<path fill="#338ced" d="M614.4 296V276.1q0 -4.0 4.0 -4.0h13.2q4.0 0 4.0 4.0V296z"/>
+<text x="625.0" y="314" text-anchor="middle" fill="#9da7b3">’19</text>
+<path fill="#338ced" d="M641.6 296V268.5q0 -4.0 4.0 -4.0h13.2q4.0 0 4.0 4.0V296z"/>
+<text x="652.2" y="314" text-anchor="middle" fill="#9da7b3">’20</text>
+<path fill="#338ced" d="M668.8 296V263.3q0 -4.0 4.0 -4.0h13.2q4.0 0 4.0 4.0V296z"/>
+<text x="679.4" y="314" text-anchor="middle" fill="#9da7b3">’21</text>
+<path fill="#338ced" d="M696.0 296V259.6q0 -4.0 4.0 -4.0h13.2q4.0 0 4.0 4.0V296z"/>
+<text x="706.6" y="314" text-anchor="middle" fill="#9da7b3">’22</text>
+<path fill="#338ced" d="M723.1 296V247.1q0 -4.0 4.0 -4.0h13.2q4.0 0 4.0 4.0V296z"/>
+<text x="733.7" y="314" text-anchor="middle" fill="#9da7b3">’23</text>
+<path fill="#338ced" d="M750.3 296V235.4q0 -4.0 4.0 -4.0h13.2q4.0 0 4.0 4.0V296z"/>
+<text x="760.9" y="314" text-anchor="middle" fill="#9da7b3">’24</text>
+<path fill="#338ced" d="M777.5 296V225.9q0 -4.0 4.0 -4.0h13.2q4.0 0 4.0 4.0V296z"/>
+<text x="788.1" y="314" text-anchor="middle" fill="#9da7b3">’25</text>
+<path fill="#338ced" d="M804.7 296V98.9q0 -4.0 4.0 -4.0h13.2q4.0 0 4.0 4.0V296z"/>
+<text x="815.2" y="314" text-anchor="middle" fill="#9da7b3">’26</text>
+<text x="815.2" y="88.9" text-anchor="middle" font-weight="600" fill="#f0f6fc">4,570</text>
+<path fill="#338ced" d="M831.8 296V296.0q0 -0.1 0.1 -0.1h21.0q0.1 0 0.1 0.1V296z"/>
+<text x="842.4" y="314" text-anchor="middle" fill="#9da7b3">’27</text>
+<text x="842.4" y="289.9" text-anchor="middle" font-weight="600" fill="#f0f6fc">2</text>
 </svg>
